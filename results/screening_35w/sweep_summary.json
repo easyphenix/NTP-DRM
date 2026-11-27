@@ -1,0 +1,54 @@
+{
+  "calibration": {
+    "ordinary_ordered_records": 160,
+    "counts_by_material": {
+      "Alumina": 69,
+      "Quartz": 55,
+      "PTFE": 36
+    },
+    "q10_median_q90": {
+      "breakdown_ratio": {
+        "0.1": 0.13872789672079844,
+        "0.5": 0.39161739268401663,
+        "0.9": 0.5798908707758216
+      },
+      "extinction_ratio": {
+        "0.1": 0.6116445107148214,
+        "0.5": 0.7739944318242116,
+        "0.9": 0.9729418567776279
+      },
+      "current_ratio": {
+        "0.1": 1.0023264198401003,
+        "0.5": 1.034310569537229,
+        "0.9": 1.2453205917585386
+      }
+    },
+    "reference": "archived planar Paschen field scaled by coaxial gap length",
+    "current_rise_scale": "legacy capacitance scaling times ordinary-dielectric correction"
+  },
+  "fixed_inputs": {
+    "power_w": 35.0,
+    "frequency_hz": 8500.0,
+    "flow_sccm": 40.0,
+    "radius_mm": 4.0,
+    "wall_mm": 3.5,
+    "length_mm": 100.0,
+    "nominal_max_vpp_kv": 40.0
+  },
+  "status": {
+    "HHH/ok": 120,
+    "HHL/ok": 120,
+    "HLH/crossing_unresolved": 2,
+    "HLH/ok": 118,
+    "HLL/ok": 120,
+    "LHH/no_bracket_in_drive_range": 2,
+    "LHH/ok": 118,
+    "LHL/no_bracket_in_drive_range": 8,
+    "LHL/ok": 112,
+    "LLH/no_bracket_in_drive_range": 8,
+    "LLH/ok": 112,
+    "LLL/no_bracket_in_drive_range": 15,
+    "LLL/ok": 105,
+    "median/ok": 120
+  }
+}

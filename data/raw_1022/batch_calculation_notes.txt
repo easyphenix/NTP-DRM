@@ -1,0 +1,1 @@
+Enter the corresponding parameter combinations and run the batch-calculation script to obtain the zero-dimensional chemical-reaction (fixed-bed plasma chemistry) simulation results. CROSS_SECTION_DRM contains the electron-impact cross-section data; MECH_DRM_TEMP and reaction_mapping jointly define the reaction-kinetics (plasma-reduced mechanism) data.

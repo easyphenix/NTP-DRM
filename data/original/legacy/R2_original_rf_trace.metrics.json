@@ -1,0 +1,64 @@
+{
+  "fonts": {
+    "Arial": {
+      "file": "Arial.ttf",
+      "sha256": "35c0f3559d8db569e36c31095b8a60d441643d95f59139de40e23fada819b833"
+    }
+  },
+  "metrics": [
+    {
+      "target": "C2H6_mole_fraction",
+      "split": "training147",
+      "n": 147,
+      "R2": 0.9717217274978018,
+      "MAE": 0.07931850308935368,
+      "RMSE": 0.10331186170891302,
+      "error_units": "pp"
+    },
+    {
+      "target": "C2H6_mole_fraction",
+      "split": "retrospective_test21",
+      "n": 21,
+      "R2": 0.9188809370903606,
+      "MAE": 0.1738254272129838,
+      "RMSE": 0.20956721431114755,
+      "error_units": "pp"
+    },
+    {
+      "target": "C2H4_mole_fraction",
+      "split": "training147",
+      "n": 147,
+      "R2": 0.9068266686328348,
+      "MAE": 0.00756714641920796,
+      "RMSE": 0.021229682471309314,
+      "error_units": "pp"
+    },
+    {
+      "target": "C2H4_mole_fraction",
+      "split": "retrospective_test21",
+      "n": 21,
+      "R2": 0.5565944916872394,
+      "MAE": 0.014049043801059048,
+      "RMSE": 0.023740606675302513,
+      "error_units": "pp"
+    },
+    {
+      "target": "C2H2_mole_fraction",
+      "split": "training147",
+      "n": 147,
+      "R2": 0.8777400178995245,
+      "MAE": 0.007568528235306734,
+      "RMSE": 0.02506048853536503,
+      "error_units": "pp"
+    },
+    {
+      "target": "C2H2_mole_fraction",
+      "split": "retrospective_test21",
+      "n": 21,
+      "R2": 0.7472121356512348,
+      "MAE": 0.00868431694560714,
+      "RMSE": 0.01380477570699217,
+      "error_units": "pp"
+    }
+  ]
+}

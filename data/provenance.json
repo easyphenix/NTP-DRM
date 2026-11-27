@@ -1,0 +1,193 @@
+{
+ "generated": "2026-11-06",
+ "note": "Byte-verified copies; originals in repo root are the read-only source of record.",
+ "files": [
+  {
+   "v2_path": "v2/data/original/scripts/01_chemical_surrogate.py",
+   "original_name": "scripts/1.\u5316\u5b66\u6a21\u578b.py",
+   "sha256": "9b3d8a1f69dfb65650ee21a7c8b346c2624f22bd66081c1c389e124610c900bf",
+   "bytes": 1671
+  },
+  {
+   "v2_path": "v2/data/original/scripts/02_parameter_correction.py",
+   "original_name": "scripts/2.\u7269\u7406\u53c2\u6570\u4fee\u6b63.py",
+   "sha256": "af8e432c64f3f64013723b3e92af3060ca7345cef4b775f386165de1688213cc",
+   "bytes": 3821
+  },
+  {
+   "v2_path": "v2/data/original/scripts/03_electrical_features.py",
+   "original_name": "scripts/3.\u7535\u5b66\u53c2\u91cf.py",
+   "sha256": "5853c0958cb9cb19e3f59650d0369cef8e8f7e48752a7fd9643f242fff33bb61",
+   "bytes": 8321
+  },
+  {
+   "v2_path": "v2/data/original/scripts/04_fit_plot.py",
+   "original_name": "scripts/4.\u62df\u5408\u6548\u679c\u7ed8\u56fe.py",
+   "sha256": "fbe4b3d595a4e658ed15bedd58f51298ee900439e8860198febb34b4ad873fef",
+   "bytes": 4641
+  },
+  {
+   "v2_path": "v2/data/original/scripts/05_parameter_correction_test.py",
+   "original_name": "scripts/5.\u7269\u7406\u53c2\u6570\u4fee\u6b63-\u6d4b\u8bd5.py",
+   "sha256": "d036fdad7b5f57eb41699377b15ebe37251f828c4c1dcd6b027bcabf45c5df22",
+   "bytes": 3700
+  },
+  {
+   "v2_path": "v2/data/original/scripts/06_electrical_features_test.py",
+   "original_name": "scripts/6.\u7535\u5b66\u53c2\u91cf-\u6d4b\u8bd5.py",
+   "sha256": "57485c3befd1eaa9f94a6c0b6482bae3da5c1737e4f3244976b18f684c069ddf",
+   "bytes": 8287
+  },
+  {
+   "v2_path": "v2/data/original/scripts/07_fit_plot_test.py",
+   "original_name": "scripts/7.\u62df\u5408\u6548\u679c\u7ed8\u56fe-\u6d4b\u8bd5.py",
+   "sha256": "02642336887f729fc62f8fdbbd7563df57b3574249186bfc95ec6ff495cac155",
+   "bytes": 5410
+  },
+  {
+   "v2_path": "v2/data/original/scripts/08_residual_model.py",
+   "original_name": "scripts/8.\u6b8b\u5dee.py",
+   "sha256": "90c8eae1fec2a55fbfa460329ee1ed15f1392cb98a3f795ed145bb1a73e15378",
+   "bytes": 23160
+  },
+  {
+   "v2_path": "v2/data/original/scripts/09_design_search.py",
+   "original_name": "scripts/9.\u5bfb\u4f18.py",
+   "sha256": "1bda506f4f0f675ac497246aee17c90d1d851936778448aec782c36f624c3ac4",
+   "bytes": 24511
+  },
+  {
+   "v2_path": "v2/data/original/data/master_electrical_168.csv",
+   "original_name": "scripts/\u8bad\u7ec3+\u6d4b\u8bd5-\u5168\u53c2\u6570\u5bf9\u7167\u8868.csv",
+   "sha256": "8584d33bbf9fec9da0869dc247e246d888167719d85d6d479ea65df1b67d64f6",
+   "bytes": 109404
+  },
+  {
+   "v2_path": "v2/data/original/data/electrical_external_75.csv",
+   "original_name": "scripts/\u5916\u90e8\u6d4b\u8bd5\u96c6.csv",
+   "sha256": "45205c0d081e72d7190d0f1ac092f745fbfc8cfef95d8bd53d9d4a8e179e13c7",
+   "bytes": 17449
+  },
+  {
+   "v2_path": "v2/data/original/data/chem_train_147.csv",
+   "original_name": "scripts/\u8bad\u7ec3.csv",
+   "sha256": "b1a30cd13e02ff6295ebc2ed63300428ac1d433cf2cbf644fe89db574fe53535",
+   "bytes": 128664
+  },
+  {
+   "v2_path": "v2/data/original/data/chem_test_21.csv",
+   "original_name": "scripts/\u6d4b\u8bd5.csv",
+   "sha256": "bc5e6dc43dc7b53f7786e1e61af72d7dac5ab6862047eebce19ceb546314019b",
+   "bytes": 19320
+  },
+  {
+   "v2_path": "v2/data/original/data/simdb_2264.csv",
+   "original_name": "scripts/GRAND_DATABASE_FINAL_COMPLETE.csv",
+   "sha256": "a7961010aa9d5a165334178da20cf6ca8a8e192f5f96a71e288725eb3769b907",
+   "bytes": 1126662
+  },
+  {
+   "v2_path": "v2/data/original/data/simdb_surrogate_2264.csv",
+   "original_name": "scripts/Combined_Chemical_Database.csv",
+   "sha256": "3a3176d0f57d9302c548486fa303ae1278efa712aed14f3c8c890349120cb3dc",
+   "bytes": 495547
+  },
+  {
+   "v2_path": "v2/data/raw_1022/\u5b9e\u9a8c\u6570\u636e.xlsx",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u5b9e\u9a8c/\u5b9e\u9a8c\u6570\u636e.xlsx",
+   "sha256": "56666e3d79e2d0f7dae5e582a3ea709e3922e670ba4fadca419df448908f05d8",
+   "bytes": 71621
+  },
+  {
+   "v2_path": "v2/data/raw_1022/\u6ce2\u5f62\u6587\u4ef6\u5904\u7406.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u5b9e\u9a8c/\u6ce2\u5f62\u6587\u4ef6\u5904\u7406.py",
+   "sha256": "cc509b758c72938e046680ab538126c3642c6f3a4e822a7b7495ec857b8ff938",
+   "bytes": 10855
+  },
+  {
+   "v2_path": "v2/data/raw_1022/\u6ce2\u5f62\u6587\u4ef6\u5904\u7406\u8bf4\u660e.txt",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u5b9e\u9a8c/\u6ce2\u5f62\u6587\u4ef6\u5904\u7406\u8bf4\u660e.txt",
+   "sha256": "d593b9c218b75d3721ac4a6b9302084a91f2220becf511f4eab5f2a3174671d9",
+   "bytes": 160
+  },
+  {
+   "v2_path": "v2/data/raw_1022/\u6279\u91cf\u8ba1\u7b97.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/\u6279\u91cf\u8ba1\u7b97.py",
+   "sha256": "7f55db5f411cc52739b672dfc82007a42850a7de9926d9d6aa9b50f50bdd175a",
+   "bytes": 9082
+  },
+  {
+   "v2_path": "v2/data/raw_1022/\u6279\u91cf\u8ba1\u7b97\u8bf4\u660e.txt",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/\u6279\u91cf\u8ba1\u7b97\u8bf4\u660e.txt",
+   "sha256": "58b0055188afcb1a4b5184fac71ff79934a657e79fff0e4b4bb5a523736a3488",
+   "bytes": 217
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/\u6279\u91cf\u8ba1\u7b97\u8bf4\u660e.txt",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/\u6279\u91cf\u8ba1\u7b97\u8bf4\u660e.txt",
+   "sha256": "58b0055188afcb1a4b5184fac71ff79934a657e79fff0e4b4bb5a523736a3488",
+   "bytes": 217
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/\u6279\u91cf\u8ba1\u7b97.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/\u6279\u91cf\u8ba1\u7b97.py",
+   "sha256": "7f55db5f411cc52739b672dfc82007a42850a7de9926d9d6aa9b50f50bdd175a",
+   "bytes": 9082
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/reaction_mapping.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/reaction_mapping.py",
+   "sha256": "c9e370f07ae80e68d1a69853dee72d74388b94460f2a850de6c685c01c87f4d9",
+   "bytes": 16786
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/main_program.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/main_program.py",
+   "sha256": "f9d9a35bca84d96c82997c9b280b212fa821945c1fdcb28a430e4023911a20dd",
+   "bytes": 13129
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/material_db.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/material_db.py",
+   "sha256": "5bb3edcf827798831cee45d743846371adcd390708da7b2edf2827524a549e1b",
+   "bytes": 1739
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/CROSS_SECTION_DRM.dat",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/CROSS_SECTION_DRM.dat",
+   "sha256": "f262731343d76e3a5f26ef9d845685c7951a2e11d7dba572033d801bcbf8bbda",
+   "bytes": 83221
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/discharge_module.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/discharge_module.py",
+   "sha256": "25bc39c3c79cd95e69acf588aa6f729692d0acf14f3fadac360417b0545b1ef4",
+   "bytes": 11757
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/simulation_state.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/simulation_state.py",
+   "sha256": "f65c1369d2d66fe089d73c6541bfa26b1a0a0ed355a6ac594a607984c8bf8c74",
+   "bytes": 2927
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/reaction_module.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/reaction_module.py",
+   "sha256": "2a0afa007cc9afb15b8982fcbf2df130dd9d950cc62e8ca06d059804538446f9",
+   "bytes": 2932
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/MECH_DRM_TEMP.yaml",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/MECH_DRM_TEMP.yaml",
+   "sha256": "6a6c6ad2db8690b77690e52428bde2480365a18d864cbb04763bc58244521591",
+   "bytes": 267030
+  },
+  {
+   "v2_path": "v2/data/raw_1022/calc/plasma_module.py",
+   "original_name": "\u6570\u636e\u811a\u672c1022/\u8ba1\u7b97/plasma_module.py",
+   "sha256": "be2e67c203e9889bcff14aca224ef41ce9fa944b00962bb2fec841a10d671fc5",
+   "bytes": 18430
+  }
+ ],
+ "waveform_files": 816
+}

@@ -1,0 +1,120 @@
+{
+  "label": "full_record_representative",
+  "z": [
+    -1.4431964004007019,
+    1.3425533623895722,
+    -0.4808125561582016,
+    -3.606361152206108
+  ],
+  "parameters_SI": [
+    5.527865445874394e-10,
+    4.431113227881192e-12,
+    924.9352318619688,
+    596.3367968551285,
+    715.7126716495512
+  ],
+  "offset_C": 2.4664967650616574e-08,
+  "objective": 0.0020924456758429216,
+  "calls": 1102,
+  "events": 18,
+  "bounds": [
+    [
+      -3.0,
+      0.7
+    ],
+    [
+      -4.0,
+      4.0
+    ],
+    [
+      -5.0,
+      5.0
+    ],
+    [
+      -6.0,
+      2.0
+    ]
+  ],
+  "charge_R2": 0.9865980377435596,
+  "charge_RMSE_nC": 35.495394079218464,
+  "charge_MAE_nC": 28.97328706782906,
+  "charge_NRMSE_range": 0.043831755694815414,
+  "drive_coefficients": [
+    -70.48968083904185,
+    171.16001636515136,
+    2570.834091888265,
+    -53.7043715441814,
+    -15.59978414420904,
+    -128.21794497614619,
+    234.23186116176842,
+    42.95353184471988,
+    -25.950484911472046,
+    -87.07685982957963,
+    -160.2982003046617
+  ],
+  "frequency_Hz": 8500.0,
+  "capacitance_status": "effective local circuit parameter, not intrinsic PZT permittivity",
+  "scope": "same specimen and measured operating condition only; no chemical calibration",
+  "features": {
+    "terminal_power_W": 28.70512182510348,
+    "net_conduction_power_W": 28.705121811412134,
+    "absolute_conduction_power_W": 28.705121811412134,
+    "weighted_gap_voltage_kV": 2.296006671208167,
+    "duty_percent_at_1e-3_peak": 78.8,
+    "energy_relative_residual": 4.769281459453445e-10,
+    "period_charge_drift_relative": 1.920216979223875e-13
+  },
+  "multi_start": [
+    {
+      "seed": 19,
+      "parameters_SI": [
+        5.322123706811894e-10,
+        4.431113227881192e-12,
+        1047.1583474626152,
+        640.7229773843221,
+        749.6512600317593
+      ],
+      "calls": 178,
+      "charge_R2": 0.9866278578268274,
+      "charge_RMSE_nC": 35.455882512405395,
+      "charge_MAE_nC": 29.175097428523934,
+      "charge_NRMSE_range": 0.04378296453786122
+    },
+    {
+      "seed": 43,
+      "parameters_SI": [
+        4.823504686517356e-10,
+        4.431113227881192e-12,
+        959.448021460007,
+        640.6011151463301,
+        655.5334834242822
+      ],
+      "calls": 92,
+      "charge_R2": 0.9753862102414124,
+      "charge_RMSE_nC": 48.10354137986425,
+      "charge_MAE_nC": 40.664070385713934,
+      "charge_NRMSE_range": 0.059401021696279685
+    },
+    {
+      "seed": 71,
+      "parameters_SI": [
+        5.454531228294461e-10,
+        4.431113227881192e-12,
+        931.7195468397267,
+        617.1055683687424,
+        703.9898086431982
+      ],
+      "calls": 93,
+      "charge_R2": 0.9859642443663362,
+      "charge_RMSE_nC": 36.32500695689366,
+      "charge_MAE_nC": 30.62001334772912,
+      "charge_NRMSE_range": 0.04485620942800615
+    }
+  ],
+  "additional_simulations": {
+    "simulations": 1473,
+    "failures": 265
+  },
+  "status": "conditional_electrical_adapter_not_global_model",
+  "training_scope": "full two-period record, after model-class selection on reciprocal cycle calibration; in-sample scores only"
+}

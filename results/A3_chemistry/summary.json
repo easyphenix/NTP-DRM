@@ -1,0 +1,50 @@
+{
+ "checks": {
+  "electrical_features": {
+   "pass": true,
+   "detail": "results/A3b_electrical_protocols/electrical_protocol_features.csv"
+  },
+  "stage1_fidelity": {
+   "pass": true,
+   "detail": {
+    "C2H2_f": 0.7961694016014642,
+    "C2H4_f": 0.8768155359305778,
+    "C2H6_f": 0.9422061954864885,
+    "CO_f": 0.9774147763795193,
+    "C_f": 0.996445082915052,
+    "Conv_CH4": 0.9834346009649269,
+    "Conv_CO2": 0.9751113777987687,
+    "Final_T_K": 0.9846323486260843,
+    "H2_f": 0.9801907904685419
+   }
+  },
+  "chem_split": {
+   "pass": true,
+   "detail": {
+    "train_unique": true,
+    "test_unique": true,
+    "overlap": true
+   }
+  },
+  "conformal_saved": {
+   "pass": true,
+   "detail": {
+    "conv_CH4_exp|80": 0.06327798933909332,
+    "conv_CH4_exp|90": 0.07070749006337618,
+    "conv_CO2_exp|80": 0.030755599102565298,
+    "conv_CO2_exp|90": 0.043774141819241746,
+    "gc_H2_frac|80": 0.015286209607229824,
+    "gc_H2_frac|90": 0.025694244305320732,
+    "gc_CO_frac|80": 0.017410070349957618,
+    "gc_CO_frac|90": 0.02478824501856558,
+    "gc_C2H6_frac|80": 0.0033835461034207783,
+    "gc_C2H6_frac|90": 0.00405545338148677,
+    "gc_C2H4_frac|80": 0.000404111170816426,
+    "gc_C2H4_frac|90": 0.0005539086712883674,
+    "gc_C2H2_frac|80": 0.0003526065029826743,
+    "gc_C2H2_frac|90": 0.0005323276984877576
+   }
+  }
+ },
+ "note": "frozen waveform features reused under each electrical protocol; historical 147/21 is retrospective; LOMO tests unseen-dielectric transfer end-to-end"
+}

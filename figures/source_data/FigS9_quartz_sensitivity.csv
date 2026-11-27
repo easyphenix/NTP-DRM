@@ -1,0 +1,9 @@
+response,case,reaction,partial_log_sensitivity
+H2_mole_fraction,quartz,CH4 + E => CH3 + E + H,0.1549350386236206
+H2_mole_fraction,quartz,CO2 + E => CO + E + O,0.4322912753555697
+H2_mole_fraction,quartz,CH3 + H (+M) <=> CH4 (+M),-0.1436006088749198
+H2_mole_fraction,quartz,CH4 + OH <=> CH3 + H2O,-0.0688350631049716
+CO_mole_fraction,quartz,CH4 + E => CH3 + E + H,0.0115564079285312
+CO_mole_fraction,quartz,CO2 + E => CO + E + O,0.6046842221593786
+CO_mole_fraction,quartz,CH3 + H (+M) <=> CH4 (+M),-0.0109203992964397
+CO_mole_fraction,quartz,CH4 + OH <=> CH3 + H2O,0.0431255524341556

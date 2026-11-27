@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and this version of the code and data."
+title: "Discharge-to-composition Mapping for Plasma Dry Reforming of Methane"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Wang
+    given-names: Xinpei
+  - family-names: Tang
+    given-names: Shi-Ya
+  - family-names: Qian
+    given-names: Chao
+  - family-names: Zhou
+    given-names: Shaodong

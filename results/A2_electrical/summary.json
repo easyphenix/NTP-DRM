@@ -1,0 +1,244 @@
+{
+ "model_version": "v2-electrical-1",
+ "metrics": [
+  {
+   "protocol": "record5",
+   "scope": "out_of_fold",
+   "n": 168,
+   "r2": 0.7295229827528915,
+   "mae_w": 10.381861777729755,
+   "rmse_w": 13.884253290432387,
+   "median_relative_error": 0.2336547675002775
+  },
+  {
+   "protocol": "record5",
+   "scope": "out_of_fold|Quartz",
+   "n": 55,
+   "r2": 0.025935954864292787,
+   "mae_w": 9.331562655191982,
+   "rmse_w": 11.041271654743907,
+   "median_relative_error": 0.22375334808542038
+  },
+  {
+   "protocol": "record5",
+   "scope": "out_of_fold|Alumina",
+   "n": 77,
+   "r2": 0.46617715166175067,
+   "mae_w": 13.388112063175015,
+   "rmse_w": 17.796112839450107,
+   "median_relative_error": 0.18869339726424753
+  },
+  {
+   "protocol": "record5",
+   "scope": "out_of_fold|PTFE",
+   "n": 36,
+   "r2": -0.7599236870491566,
+   "mae_w": 5.55645010440455,
+   "rmse_w": 5.997036673989947,
+   "median_relative_error": 0.3076867585147167
+  },
+  {
+   "protocol": "record5",
+   "scope": "fold1|validation",
+   "n": 34,
+   "r2": 0.723989456763744,
+   "mae_w": 11.580156230977272,
+   "rmse_w": 15.372123848873754,
+   "median_relative_error": 0.22177243784822526
+  },
+  {
+   "protocol": "record5",
+   "scope": "fold2|validation",
+   "n": 34,
+   "r2": 0.7595084783981656,
+   "mae_w": 8.597155592987155,
+   "rmse_w": 12.397061693973097,
+   "median_relative_error": 0.14995165342186229
+  },
+  {
+   "protocol": "record5",
+   "scope": "fold3|validation",
+   "n": 34,
+   "r2": 0.6004235962770519,
+   "mae_w": 10.046223153228128,
+   "rmse_w": 13.793365198269688,
+   "median_relative_error": 0.2247238783760869
+  },
+  {
+   "protocol": "record5",
+   "scope": "fold4|validation",
+   "n": 33,
+   "r2": 0.6797985359066594,
+   "mae_w": 11.179976416746175,
+   "rmse_w": 14.41483091960348,
+   "median_relative_error": 0.2717775380472445
+  },
+  {
+   "protocol": "record5",
+   "scope": "fold5|validation",
+   "n": 33,
+   "r2": 0.7962525566473617,
+   "mae_w": 10.533738414588731,
+   "rmse_w": 13.257842770118476,
+   "median_relative_error": 0.2556139324213789
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "out_of_fold",
+   "n": 168,
+   "r2": 0.6637694460102443,
+   "mae_w": 11.131489522082138,
+   "rmse_w": 15.480177344083913,
+   "median_relative_error": 0.221579006035833
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "out_of_fold|Quartz",
+   "n": 55,
+   "r2": 0.1044013310745846,
+   "mae_w": 9.160137267247842,
+   "rmse_w": 10.587222944400468,
+   "median_relative_error": 0.22617397761426236
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "out_of_fold|Alumina",
+   "n": 77,
+   "r2": 0.2837944909422271,
+   "mae_w": 15.170782136081007,
+   "rmse_w": 20.61319920724156,
+   "median_relative_error": 0.18359573866988552
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "out_of_fold|PTFE",
+   "n": 36,
+   "r2": -0.8708322913711657,
+   "mae_w": 5.5036795981369435,
+   "rmse_w": 6.1831134496049405,
+   "median_relative_error": 0.2872114692389103
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "fold1|validation",
+   "n": 34,
+   "r2": 0.6974876696004604,
+   "mae_w": 10.322847570624246,
+   "rmse_w": 14.87877681614901,
+   "median_relative_error": 0.18686500179055548
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "fold2|validation",
+   "n": 34,
+   "r2": 0.69445435337486,
+   "mae_w": 9.92478631222627,
+   "rmse_w": 12.919946648526562,
+   "median_relative_error": 0.19523166611720566
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "fold3|validation",
+   "n": 34,
+   "r2": 0.7782193008186171,
+   "mae_w": 9.120430604745376,
+   "rmse_w": 12.299206308991092,
+   "median_relative_error": 0.19849155534236007
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "fold4|validation",
+   "n": 33,
+   "r2": 0.6115408401338103,
+   "mae_w": 13.499624461438753,
+   "rmse_w": 17.899475426608966,
+   "median_relative_error": 0.24511664384693854
+  },
+  {
+   "protocol": "condgroup5",
+   "scope": "fold5|validation",
+   "n": 33,
+   "r2": 0.5556479022055731,
+   "mae_w": 12.911770906183637,
+   "rmse_w": 18.53777507246985,
+   "median_relative_error": 0.27041967086755175
+  },
+  {
+   "protocol": "external75",
+   "scope": "all",
+   "n": 75,
+   "r2": 0.2120912259879867,
+   "mae_w": 7.15047480929866,
+   "rmse_w": 8.112058723368257,
+   "median_relative_error": 0.21638101563569714
+  },
+  {
+   "protocol": "external75",
+   "scope": "Quartz",
+   "n": 74,
+   "r2": 0.2182499462015458,
+   "mae_w": 7.161786813584387,
+   "rmse_w": 8.133641687837773,
+   "median_relative_error": 0.21915894496396732
+  },
+  {
+   "protocol": "external75",
+   "scope": "PTFE",
+   "n": 1,
+   "r2": null,
+   "mae_w": 6.313386492154862,
+   "rmse_w": 6.313386492154862,
+   "median_relative_error": 0.18124241172644742
+  }
+ ],
+ "checks": {
+  "coaxial_prior_vs_archived": {
+   "pass": true,
+   "detail": {
+    "median_rel_diff_Cd": 0.7380666158220415,
+    "median_rel_diff_Cg": 0.23317788904674908
+   }
+  },
+  "scripts_pub_crosscheck": {
+   "pass": true,
+   "detail": {
+    "rows": 168,
+    "measured_vpp_kv max_abs_diff": 0.0,
+    "frequency_khz max_abs_diff": 0.0,
+    "gap_mm max_abs_diff": 0.0,
+    "reported_power_w max_abs_diff": 0.0,
+    "prior_dielectric_capacitance_pf max_abs_diff": 0.0,
+    "prior_gap_capacitance_pf max_abs_diff": 0.0,
+    "prior_breakdown_voltage_v max_abs_diff": 0.0,
+    "inverted_dielectric_capacitance_pf max_abs_diff": 0.0,
+    "inverted_gap_capacitance_pf max_abs_diff": 0.0,
+    "inverted_breakdown_voltage_v max_abs_diff": 0.0,
+    "inverted_extinction_voltage_v max_abs_diff": 0.0,
+    "inverted_current_scale_a_per_s max_abs_diff": 0.0
+   }
+  },
+  "waveform_inversion_qc": {
+   "pass": true,
+   "detail": {
+    "records_matched": 168,
+    "power_exact_matches_lt_0.05W": 77,
+    "median_rel_dev": {
+     "Cd_rel_dev": -0.0013963006515428922,
+     "Cg_rel_dev": 0.4314067290800586,
+     "Vb_rel_dev": 0.055219546731668845,
+     "Vs_rel_dev": 0.82362688198391,
+     "vpp_rel_dev": -0.00208062518147506
+    },
+    "interpretation": "delivered inversion reproduces power/charge labels exactly; capacitance/threshold labels deviate (tangent-selection variant); v2 reports both archived labels and recomputed labels"
+   }
+  },
+  "identity_bounds": {
+   "pass": true,
+   "detail": {
+    "max_current_residual": 3.713762797212943e-16,
+    "max_energy_residual": 1.8924116578249994e-05
+   }
+  }
+ },
+ "note": "168 records, archived inversion-derived labels; 75 external = cross-condition (different frequency/flow grid) electrical records, viewed during prior development; not a blind test."
+}

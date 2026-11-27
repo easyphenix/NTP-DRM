@@ -1,0 +1,1 @@
+Place the waveform-processing script in the same folder as the waveform files and run it to extract the circuit parameters in batch. Note that the frequency f set in the script must be identical to the frequency of the waveform files.

@@ -1,0 +1,53 @@
+{
+  "median_solved": 105,
+  "high_permittivity_nodes": 105,
+  "solved_in_all_9_cases": 91,
+  "CH4_at_least_80_pct_in_all_9_cases": 5,
+  "median_at_least_80_pct": 8,
+  "median_at_least_80_pct_and_voltage_interior": 0,
+  "median_voltage_bounds": {
+    "interior": 61,
+    "ceiling": 30,
+    "floor": 14
+  },
+  "median_highest": {
+    "epsilon": 10000.0,
+    "gap_mm": 1.0,
+    "pred_CH4": 0.9001333418268959,
+    "pred_CO2": 0.9686461298574672,
+    "voltage_bound": "floor"
+  },
+  "median_CH4_pct_range": [
+    5.14836559417135,
+    90.01333418268959
+  ],
+  "max_35_w_error_w": 0.009999924347702915,
+  "pzt_archived_pct": {
+    "CH4": 89.06036697,
+    "CO2": 85.637009662,
+    "H2": 37.52034011,
+    "CO": 38.70440307
+  },
+  "pzt_solved_cases": 9,
+  "pzt_median": {
+    "status": "ok",
+    "applied_vpp_kv": 14.321831164062166,
+    "raw_effective_voltage_kv": 2.2599914088148148,
+    "effective_voltage_kv": 2.0,
+    "voltage_bound": "ceiling",
+    "breakdown_v": 6329.211751333872,
+    "extinction_v": 4898.774653368783,
+    "current_rise_a_s": 1034.4300534000583,
+    "terminal_power_w": 34.99162811135948,
+    "duty_fraction": 0.4145346366340841,
+    "pulse_count_per_half_cycle": 1.0,
+    "pred_CH4": 0.7948678675066801,
+    "pred_CO2": 0.85949449706029,
+    "pred_H2": 0.3397224779670042,
+    "pred_CO": 0.4075121630457519,
+    "signed_error_CH4_pp": -9.573580219331987,
+    "signed_error_CO2_pp": 0.31244004402900316,
+    "signed_error_H2_pp": -3.548092313299577,
+    "signed_error_CO_pp": 2.0468132345751897
+  }
+}

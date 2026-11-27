@@ -1,0 +1,25 @@
+response,case,reaction,partial_log_sensitivity
+H2_mole_fraction,quartz,CH4 + E => CH3 + E + H,0.1549350386236206
+H2_mole_fraction,quartz,CO2 + E => CO + E + O,0.4322912753555697
+H2_mole_fraction,quartz,CH3 + H (+M) <=> CH4 (+M),-0.1436006088749198
+H2_mole_fraction,quartz,CH4 + OH <=> CH3 + H2O,-0.06883506310497164
+H2_mole_fraction,pzt_low,CH4 + E => CH3 + E + H,0.16483313298181637
+H2_mole_fraction,pzt_low,CO2 + E => CO + E + O,0.5366680321249513
+H2_mole_fraction,pzt_low,CH3 + H (+M) <=> CH4 (+M),-0.09930141031904878
+H2_mole_fraction,pzt_low,CH4 + OH <=> CH3 + H2O,-0.051091344904710984
+H2_mole_fraction,pzt_high,CH4 + E => CH3 + E + H,0.21338380040778906
+H2_mole_fraction,pzt_high,CO2 + E => CO + E + O,0.14186488095136895
+H2_mole_fraction,pzt_high,CH3 + H (+M) <=> CH4 (+M),-0.06853430753551677
+H2_mole_fraction,pzt_high,CH4 + OH <=> CH3 + H2O,-0.030646564352210602
+CO_mole_fraction,quartz,CH4 + E => CH3 + E + H,0.011556407928531244
+CO_mole_fraction,quartz,CO2 + E => CO + E + O,0.6046842221593786
+CO_mole_fraction,quartz,CH3 + H (+M) <=> CH4 (+M),-0.010920399296439752
+CO_mole_fraction,quartz,CH4 + OH <=> CH3 + H2O,0.04312555243415565
+CO_mole_fraction,pzt_low,CH4 + E => CH3 + E + H,0.0035225377553240234
+CO_mole_fraction,pzt_low,CO2 + E => CO + E + O,0.7809759340729671
+CO_mole_fraction,pzt_low,CH3 + H (+M) <=> CH4 (+M),-0.003065674611516413
+CO_mole_fraction,pzt_low,CH4 + OH <=> CH3 + H2O,0.04268329164073533
+CO_mole_fraction,pzt_high,CH4 + E => CH3 + E + H,0.02263746747037226
+CO_mole_fraction,pzt_high,CO2 + E => CO + E + O,0.5120044225667603
+CO_mole_fraction,pzt_high,CH3 + H (+M) <=> CH4 (+M),-0.008088006087746366
+CO_mole_fraction,pzt_high,CH4 + OH <=> CH3 + H2O,0.04546939396345893

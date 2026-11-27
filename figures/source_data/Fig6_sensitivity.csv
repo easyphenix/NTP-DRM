@@ -1,0 +1,17 @@
+response,case,reaction,partial_log_sensitivity,effective_voltage_kv
+H2_mole_fraction,pzt_low,CH4 + E => CH3 + E + H,0.1648331329818163,1.278
+H2_mole_fraction,pzt_low,CO2 + E => CO + E + O,0.5366680321249513,1.278
+H2_mole_fraction,pzt_low,CH3 + H (+M) <=> CH4 (+M),-0.0993014103190487,1.278
+H2_mole_fraction,pzt_low,CH4 + OH <=> CH3 + H2O,-0.0510913449047109,1.278
+H2_mole_fraction,pzt_high,CH4 + E => CH3 + E + H,0.213383800407789,2.296
+H2_mole_fraction,pzt_high,CO2 + E => CO + E + O,0.1418648809513689,2.296
+H2_mole_fraction,pzt_high,CH3 + H (+M) <=> CH4 (+M),-0.0685343075355167,2.296
+H2_mole_fraction,pzt_high,CH4 + OH <=> CH3 + H2O,-0.0306465643522106,2.296
+CO_mole_fraction,pzt_low,CH4 + E => CH3 + E + H,0.003522537755324,1.278
+CO_mole_fraction,pzt_low,CO2 + E => CO + E + O,0.7809759340729671,1.278
+CO_mole_fraction,pzt_low,CH3 + H (+M) <=> CH4 (+M),-0.0030656746115164,1.278
+CO_mole_fraction,pzt_low,CH4 + OH <=> CH3 + H2O,0.0426832916407353,1.278
+CO_mole_fraction,pzt_high,CH4 + E => CH3 + E + H,0.0226374674703722,2.296
+CO_mole_fraction,pzt_high,CO2 + E => CO + E + O,0.5120044225667603,2.296
+CO_mole_fraction,pzt_high,CH3 + H (+M) <=> CH4 (+M),-0.0080880060877463,2.296
+CO_mole_fraction,pzt_high,CH4 + OH <=> CH3 + H2O,0.0454693939634589,2.296
